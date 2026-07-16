@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Experience with Flowcharts as a First Programming Language</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <section class="slide title-slide dark">
+        <img class="brand-mark title-brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <div class="title-block">
+          <p class="title-kicker">My Experience with</p>
+          <h1>Flowcharts as a First Programming Language</h1>
+        </div>
+        <div class="author">
+          <span class="author-name">Anup Kalbalia</span>
+          <span>Associate Professor of Practice, IIT Gandhinagar</span>
+          <span>Founder and Member, Justuju</span>
+        </div>
+        <aside class="notes">
+          Open with the personal framing. Say: I want to share my experience of using flowcharts as the first programming language for beginners, especially where syntax, tooling, and access become barriers before programming thinking even starts. Emphasize that you did not treat flowcharts merely as a precursor or a diagramming aid. For a significant part of the introduction to programming, flowcharts were the programming language: students solved problems, traced execution, handled variables and conditions, and built rigor on paper.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Context</h2>
+        <div class="email-frame">
+          <div class="email-bar">
+            <strong>21 Aug 2025 · Rethinking CS101 with Flowcharts in the age of AI</strong>
+          </div>
+          <div class="email-shot">
+            <img src="assets/iitgn-talk-invite.png" alt="Invite for IIT Gandhinagar talk">
+            <span class="highlight title-highlight"></span>
+            <span class="highlight abstract-highlight"></span>
+          </div>
+        </div>
+        <aside class="notes">
+          Say: Good morning everyone. Recently I delivered a small talk on Rethinking CS101 with Flowcharts in the age of AI at IIT Gandhinagar. I was demonstrating a tool to automate evaluation of hand-drawn flowcharts with the help of LLMs. A student could draw a flowchart on paper, we could take a picture, convert it into Python code, send that code to an online judge, and get a verdict for the teacher. The tool was developed at Justuju, a small technology experiment I started in 2024. But the reason we built the tool was my conviction that flowcharts are one of the easiest ways to learn coding, especially for students with no programming background and for students who have had limited access to digital devices.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Tool</h2>
+        <p class="center-subtitle">From paper flowchart to teacher verdict</p>
+        <div class="tool-flow diagram-flow">
+          <div>
+            <span class="tool-icon">1</span>
+            <strong>Hand-drawn flowchart</strong>
+            <small>pen/pencil on paper</small>
+          </div>
+          <div>
+            <span class="tool-icon">2</span>
+            <strong>Photo submission</strong>
+            <small>student work as image</small>
+          </div>
+          <div>
+            <span class="tool-icon">3</span>
+            <strong>LLM conversion</strong>
+            <small>flowchart to Python</small>
+          </div>
+          <div>
+            <span class="tool-icon">4</span>
+            <strong>Online judge</strong>
+            <small>stringent test cases</small>
+          </div>
+          <div>
+            <span class="tool-icon">5</span>
+            <strong>Verdict</strong>
+            <small>yes/no for teacher</small>
+          </div>
+        </div>
+        <aside class="notes">
+          Present the tool early because it explains the context of the IITGN talk. Mention verbally that it was built at Justuju as a small technology experiment, and that the feedback goes to the teacher, not necessarily directly to the student. The tool uses LLMs to transcribe the flowchart into code or an intermediate representation, then uses normal test cases through an online judge. Mention the caution: LLMs should read the student's logic faithfully, not silently fix it. Some guidelines are needed for arrows, variable names, and image clarity, but too many guidelines can bring back syntax burden.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Disclaimers</h2>
+        <div class="disclaimer-grid">
+          <div>
+            <h3>A Practitioner's Bias</h3>
+            <p>I have a strong conviction that flowcharts are one of the easiest ways to begin coding, and that conviction creates bias.</p>
+          </div>
+          <div>
+            <h3>Not a formal research study</h3>
+            <p>Practice-based evidence from teaching and observing multiple learner groups over many years.</p>
+          </div>
+          <div>
+            <h3>Audience and duration</h3>
+            <p>The experience spans school students, undergraduate learners, and livelihood-oriented programs with very different starting points.</p>
+          </div>
+        </div>
+        <aside class="notes">
+          Be transparent early. Say that this is a strong practitioner view, not a research result. You are not claiming a controlled study. You are saying: across many years of learning, teaching, and observing different learner groups, this pattern has kept repeating. Syntax and tooling often take over before the student learns to think in instructions.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Learner Contexts</h2>
+        <div class="audience-cards">
+          <div>
+            <h3>CodeChef</h3>
+            <ul>
+              <li>Mostly classes 7-8</li>
+              <li>Selected by Math teachers</li>
+              <li>90 hours over 15 days</li>
+              <li>60-75 hours on flowcharts</li>
+              <li>15-20 hours: Python</li>
+              <li>Solved ad-hoc online judge problems</li>
+            </ul>
+          </div>
+          <div>
+            <h3>NavGurukul</h3>
+            <ul>
+              <li>Young adults</li>
+              <li>First-generation learners</li>
+              <li>Livelihood-oriented learning</li>
+              <li>One-year program</li>
+              <li>Flowcharts with Math in parallel</li>
+              <li>First language after flowcharts: C</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Xcelevate</h3>
+            <ul>
+              <li>Undergraduate students</li>
+              <li>Underserved communities</li>
+              <li>Part of a one-year program</li>
+              <li>Strict two-month flowchart intervention</li>
+              <li>First language after flowcharts: Java</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          This slide should set the audience boundary and also the duration of the intervention. You are not talking about children in highly resourced schools who already have computers and confidence with tools. In CodeChef, most students were from classes 7 and 8, selected by their Math teachers because they had a good foundation in Math. Some students came from classes 9, 10, 11, and 12, but I felt that by then exam pressure and academic tracks had already taken over. That is an anecdotal observation, not a slide claim. The school program was about 90 hours over 15 days. Roughly 60-75 hours went into flowcharts and 15-20 hours into Python. The outcome was important: students could convert their logic into code and solve ad-hoc problems on an online judge. At NavGurukul, the program was around one year and less cohort-structured. Flowcharts were still integral because the starting base was lower; Math and other foundations had to be taught in parallel before programming language became meaningful. There, the first language after flowcharts became C because the program was moving toward data structures, and teaching data structures in C made more sense than doing Python first and then C. At Xcelevate, the structure was clearer: a one-year program with a strict two-month flowchart intervention, followed by Java because that was the language they wanted to teach. The point is that the flowchart stage was language agnostic. It made the transition easier whether the next language was Python, C, or Java.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Curriculum Around Flowcharts</h2>
+        <div class="curriculum-layout">
+          <div>
+            <h3>Module 0</h3>
+            <ul>
+              <li>Comfort with the machine</li>
+              <li>Typing and basic tool confidence</li>
+              <li>Math support where needed</li>
+              <li>Reducing fear before coding</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Module 1</h3>
+            <ul>
+              <li>Number systems</li>
+              <li>Binary conversions</li>
+              <li>Boolean logic</li>
+              <li>Logic gates</li>
+              <li>Bitwise operators</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Module 2</h3>
+            <ul>
+              <li>Flowcharts as the first medium</li>
+              <li>Concept of a variable</li>
+              <li>Assignment operator</li>
+              <li>Conditions</li>
+              <li>Loops</li>
+              <li>Arrays</li>
+              <li>Dry-runs</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          Explain that flowcharts were not used in isolation. They were part of a broader introduction to CS. Module 0 was about comfort with the machine: typing, basic tool confidence, reducing fear before coding, and Math support where needed. Clarify verbally that Math support was not part of the original school curriculum in the same way; it became important in NavGurukul because some learners did not have enough class 7-8 Math fluency or enough comfort with machines. Module 1 built conceptual foundations such as number systems, binary conversion, Boolean logic, gates, and bitwise operators. Module 2 used flowcharts as the first programming medium for the concept of a variable, assignment operator, conditions, loops, arrays, and dry-runs. The point is: flowcharts provided the low-friction programming medium, but the curriculum around them built the foundations.
+        </aside>
+      </section>
+
+      <section class="slide content-slide why-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Why Flowcharts?</h2>
+        <div class="why-focus-layout">
+          <div class="flowchart-puzzle">
+            <img class="flowchart-hero" src="assets/media/image4.png" alt="Example handwritten flowchart">
+          </div>
+          <div class="why-points">
+            <p class="fragment"><span>1</span>Separate syntax from instructions</p>
+            <p class="fragment"><span>2</span>Pen and paper, zero tool load</p>
+            <p class="fragment"><span>3</span>Visible control flow, no hidden jumps</p>
+            <p class="fragment"><span>4</span>Loops are returning arrows</p>
+            <p class="fragment"><span>5</span>Dry-runs make execution concrete</p>
+            <p class="fragment"><span>6</span>Less trial and error</p>
+          </div>
+        </div>
+        <aside class="notes">
+          This is the main "remove cognitive load" slide. Explain that the first skill in programming is not Python syntax; it is giving precise instructions to a computer. Flowcharts separate syntax from instructions. They remove IDE setup, compiler errors, typing fear, syntax symbols, indentation, brackets, and language-specific keywords. The student can focus on sequence, condition, loop, variable update, and output. Paper and pencil are not only cheap; they remove tool load. We tried for a long time to teach flowcharts on computers, but drawing flowcharts digitally creates its own cognitive load: boxes, arrows, alignment, edits, and tool friction. On paper, even though erasing and redrawing can be annoying, thoughts can still flow more freely. The goal was to give students space and time to think, instead of making them worry about whether the oval, arrow, or tool interaction was correct. This was useful across very different school contexts: an international school, Modern School Barakhamba, RPVV/RPKV-style government schools in Delhi, and Army Public School Agra. Some students had strong exposure to digital devices; some first-generation learners had almost none. The common benefit was reducing distraction and cognitive load from tools. For control flow, stress that there are no hidden jumps. In text code, and even in many block-based environments, an if block, else block, or loop requires the student to understand where execution jumps next. In a flowchart, that movement is not hidden. The arrow shows exactly where execution goes for conditions and loops. Loops are especially intuitive because a loop is literally an arrow returning to an earlier condition or instruction. Students can simply follow the arrows. Flowcharts also reduce trial and error. Students do not need to keep running code and guessing. They can dry-run the flowchart, find which input case fails, and debug without using a computer. For students intimidated by machines, typing was a separate empowerment tool: even 15-20 words per minute can change confidence. In NavGurukul especially, basic typing practice helped students feel that the machine was usable before programming became the main challenge.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Start With Precise Problems</h2>
+        <div class="precise-problems">
+          <div>
+            <h3>Avoid early ambiguity</h3>
+            <ul>
+              <li>"Make tea" can become subjective.</li>
+              <li>The outcome is hard to test.</li>
+              <li>Students may not know what is expected.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Prefer testable outcomes</h3>
+            <ul>
+              <li>Take two numbers; print the maximum.</li>
+              <li>Take five numbers; print the average.</li>
+              <li>Given marks; print pass or fail.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="bottom-thesis">Early goal: precise instructions to a computer, not open-ended decomposition.</p>
+        <aside class="notes">
+          Say that early flowchart problems should have a crisp computational outcome. Generic tasks like "make tea" can work for some learners, but they can also confuse many students because the outcome is subjective. What tea? How much water? What counts as correct? Unless we provide the recipe, students are not practicing programming precision; they are negotiating ambiguity. That may build abstraction or decomposition later, but it is not the first skill here. The first skill is: given a clear input-output task, can the student give precise instructions to the computer? Use examples like max of two numbers, average of five numbers, pass/fail based on marks. These are testable. Students can dry-run them, compare outputs, and see correctness.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Conditions Build Rigor</h2>
+        <div class="condition-slide">
+          <div class="condition-copy">
+            <h3>Conditions are where rigor begins</h3>
+            <ul>
+              <li>Which path does this input take?</li>
+              <li>Use what the previous condition proved.</li>
+              <li>Which comparison is now unnecessary?</li>
+              <li>How many test cases are needed?</li>
+            </ul>
+          </div>
+          <div class="condition-ladder">
+            <div>Max of 2 numbers</div>
+            <div>Max of 3 numbers</div>
+            <div>No <code>AND</code> / <code>OR</code></div>
+            <div>Fewer comparisons</div>
+            <div>Second maximum</div>
+            <div>Tournament method</div>
+            <div>Frequency of 5 numbers</div>
+          </div>
+        </div>
+        <aside class="notes">
+          This is the key pedagogical slide. Say: flowcharts help because they remove syntax, but rigor comes from the problem sequence. The max problem is a good example. Start with max of two numbers, then max of three, then remove AND/OR, then ask for fewer comparisons, then second maximum, then tournament-style thinking. The problem stays similar, but the constraint changes. That is where students learn to reuse information from earlier conditions and avoid unnecessary checks. Then move to a problem like taking five numbers and finding the frequency of each value. If students can solve that with a flowchart, they have built enough rigor to solve many programming problems. The point is not to learn ten Python tricks for the same task; the point is to build the thinking once, deeply.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Dry-running as a Key Tool</h2>
+        <div class="dryrun-layout">
+          <div class="rules">
+            <p><span>1</span>Write every variable change on paper.</p>
+            <p><span>2</span>Evaluate every condition in your head.</p>
+            <p><span>3</span>Follow the arrow, not intuition.</p>
+            <p><span>4</span>Be dumb. Follow instructions.</p>
+          </div>
+          <div class="state-table">
+            <div class="row header"><span>Step</span><span>A</span><span>B</span><span>MAX</span></div>
+            <div class="row"><span>input</span><span>7</span><span>4</span><span>-</span></div>
+            <div class="row"><span>A &gt; B?</span><span>7</span><span>4</span><span>-</span></div>
+            <div class="row"><span>assign</span><span>7</span><span>4</span><span>7</span></div>
+          </div>
+        </div>
+        <aside class="notes">
+          Emphasize that drawing is not the main learning mechanism; dry-run is. Your rule is simple: write every variable change on paper, evaluate every condition in your head, and follow the arrow. Do not use intuition. Tell students: be dumb and follow instructions. That is the point. A computer does not understand intention; it executes the next instruction. This teaches that a program is a sequence of state changes, not text on a page. You can also test dry-running directly: give students a flowchart and one input case, and ask them to produce the output. Some students can dry-run well before they can write a correct flowchart, and that is still progress.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Designing Test Cases</h2>
+        <div class="testcase-layout">
+          <div class="testcase-card">
+            <h3>Cover all orderings</h3>
+            <p>Max / second max of 3 numbers has <strong>6</strong> orderings.</p>
+            <p>Second max of 4 numbers has <strong>24</strong> orderings.</p>
+          </div>
+          <div class="testcase-card">
+            <h3>Change the nature of inputs</h3>
+            <p>All positive, all negative, mixed signs, equal values, and edge cases.</p>
+          </div>
+          <div class="testcase-card">
+            <h3>Dry-run every case</h3>
+            <p>Use each input to prove correctness or find the path that breaks.</p>
+          </div>
+        </div>
+        <p class="bottom-thesis">Rigor comes from tracing every meaningful case, not from trusting one successful run.</p>
+        <aside class="notes">
+          Make this a separate teaching point. After students learn to dry-run, they need to learn which inputs to dry-run. For max of three numbers, or second maximum of three numbers, there are six possible orderings of the three values. A correct flowchart should be tested against all six. If there are four numbers and we are finding second maximum, there are 24 possible orderings. Also test the nature of values: all negative numbers, mixed positive and negative numbers, equal values, and edge cases. This builds rigor. The more students practice dry-running every meaningful case, the more they understand correctness. You can also assess dry-running separately: give students a flowchart and an input case, then ask what output it produces. Many such exercises can exist. Some students may understand dry-running before they can write a flowchart; that is useful evidence of progress.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Issues</h2>
+        <div class="issues-layout">
+          <div class="issue-primary">
+            <span>The issue</span>
+            <strong>Scalability</strong>
+          </div>
+          <div class="issue-reasons">
+            <h3>Why it becomes hard</h3>
+            <p><span>1</span>Manual checking load</p>
+            <p><span>2</span>Consistency of evaluation</p>
+            <p><span>3</span>Feedback loops for teachers</p>
+          </div>
+        </div>
+        <aside class="notes">
+          Keep this slide short. Say that pedagogically you were convinced, but operationally the problem was scale. A class of 20, 30, or 40 can work with teacher and peer checking. At 100 or 200 students, checking flowcharts becomes slow and inconsistent. The issue was never whether flowcharts help; the issue was how to evaluate them reliably at scale. This was the problem you carried for years: from around 2014, when you were already using flowcharts seriously, until 2024, when LLMs made it possible to build a tool that preserved paper-and-pen drawing while adding scalable checking. The important point is that you waited because the ease of paper was non-negotiable. You did not want a digital flowcharting tool that excluded students or took away the unplugged nature of the method.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Scaling in the Classroom</h2>
+        <div class="scaling-flow">
+          <div>
+            <strong>Teacher verifies first correct solutions</strong>
+            <span>Check carefully until 2-3 students are clearly reliable.</span>
+          </div>
+          <div>
+            <strong>Correct solvers become checkers</strong>
+            <span>They dry-run peers' flowcharts and explain failures.</span>
+          </div>
+          <div>
+            <strong>Pool of checkers grows</strong>
+            <span>Teacher verifies correct submissions and disputed cases.</span>
+          </div>
+        </div>
+        <p class="bottom-thesis">This is the classroom workaround; the LLM tool was an attempt to scale the same idea.</p>
+        <aside class="notes">
+          Explain the classroom scaling technique as one response to the evaluation issue. When there are many flowcharts to evaluate, you do not try to check every student's work alone. First, you check the early submissions yourself until you find two or three students whose flowcharts are correct and whose reasoning you trust. Those students then become checkers. They check other students' flowcharts by dry-running them, not by intuition. If a flowchart is wrong and both students agree after the dry-run, you do not need to verify every wrong answer. If there is disagreement, or if a student is not convinced, you step in. If a flowchart is marked correct, you may verify it before adding that student to the checker pool. This makes dry-running central: students are not only submitting answers, they are learning to prove correctness or find the counterexample. This helped a lot in moderate-sized classes, but for very large classes it was still intimidating. Use the bottom line as a bridge: this brings us back to the LLM tool from the IIT Gandhinagar talk. The tool was not a different pedagogy; it was an attempt to scale the same paper-flowchart evaluation idea.
+        </aside>
+      </section>
+
+      <section class="slide content-slide">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Learning</h2>
+        <p class="learning-thesis">Once the thinking was done in flowcharts, learning the language became much lighter.</p>
+        <div class="learning-layout">
+          <div class="learning-step">
+            <strong>Flowchart stage</strong>
+            <span>Instructions, state changes, conditions, loops, dry-runs, and test cases.</span>
+          </div>
+          <div class="learning-step">
+            <strong>One-day syntax handoff</strong>
+            <span>Students converted 5-6 of their own flowcharts into code.</span>
+          </div>
+          <div class="learning-step">
+            <strong>Online judge submission</strong>
+            <span>The same logic now ran against test cases as executable code.</span>
+          </div>
+        </div>
+        <div class="syntax-strip">
+          <span>concept of a variable</span>
+          <span>assignment operator (=)</span>
+          <span>input / output</span>
+          <span><code>if</code></span>
+          <span><code>while</code></span>
+          <span>arrays</span>
+        </div>
+        <aside class="notes">
+          End with the strongest outcome. Say that by the time students moved to a programming language, the main programming work had already happened at the flowchart level: choosing instructions, tracing state, using conditions, building loops, and checking cases. So the language handoff became much smaller. In the school context, students got about one day to learn basic syntax and convert five or six of their own flowcharts into Python programs that could be submitted to an online judge. In other contexts, the next language was C or Java. We did not teach functions at this stage. The syntax was deliberately minimal: concept of a variable, assignment operator, input and output, if conditions, while loops, and arrays. This worked well because students were not inventing logic and learning syntax at the same time. They already knew what the program should do; the language became the way to express it.
+        </aside>
+      </section>
+
+      <section class="slide thankyou-slide dark">
+        <img class="brand-mark" src="assets/media/image1.png" alt="Justuju mark">
+        <h2>Thank you</h2>
+        <aside class="notes">
+          Close here. If useful, restate the core recommendation: before students move deeply into a programming language, give them serious time with precise flowchart problems, dry-runs, and test cases.
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      width: 1920,
+      height: 1080,
+      margin: 0,
+      controls: true,
+      progress: true,
+      center: false,
+      transition: 'fade',
+      backgroundTransition: 'fade',
+      plugins: [ RevealNotes ]
+    });
+  </script>
+</body>
+</html>
